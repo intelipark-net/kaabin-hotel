@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kaabin Hotel de Cabañas · Project, 3D viewers and documents</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inria+Serif:wght@400;700&family=Roboto+Flex:opsz,wght@8..144,300..700&display=swap">
+<style>
+:root{--sky:#6EC1E4;--leaf:#61CE70;--navy:#163A5F;--gray:#54595F;--cream:#FDF9F4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--gray);font:16px/1.55 "Roboto Flex",system-ui,sans-serif}
+h1,h2,h3{font-family:"Inria Serif",Georgia,serif;color:var(--navy);line-height:1.2;margin:0 0 .4em}
+a{color:var(--navy)}
+header.top{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);border-bottom:1px solid #eee}
+.nav{max-width:1180px;margin:auto;display:flex;gap:18px;align-items:center;padding:10px 20px;flex-wrap:wrap}
+.nav b{font-family:"Inria Serif",serif;color:var(--navy);font-size:18px;margin-right:auto}
+.nav a{text-decoration:none;font-size:14px;font-weight:600}
+.hero{background:linear-gradient(180deg,var(--cream),#fff);padding:46px 20px 30px}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+.hero h1{font-size:clamp(30px,5vw,48px)}
+.tag{display:inline-block;background:#fff4e5;color:#a35b00;border:1px solid #f2c98a;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin-bottom:12px}
+.lead{font-size:18px;max-width:780px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:24px 0 0}
+.stat{background:#fff;border:1px solid #e8eef3;border-left:4px solid var(--sky);border-radius:10px;padding:12px 14px}
+.stat b{display:block;font:700 24px/1.1 "Inria Serif",serif;color:var(--navy)}
+.stat span{font-size:13px}
+section{padding:40px 0;border-top:1px solid #f0f0f0}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media(max-width:820px){.cols{grid-template-columns:1fr}}
+ul.facts{padding-left:18px;margin:.4em 0}ul.facts li{margin:.3em 0}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+.vcard{display:flex;flex-direction:column;text-decoration:none;color:inherit;border:1px solid #e6ebef;border-radius:14px;overflow:hidden;background:#fff;transition:transform .15s,box-shadow .15s}
+.vcard:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(22,58,95,.12)}
+.vcard img{width:100%;height:auto;aspect-ratio:900/553;object-fit:cover;display:block;background:var(--cream)}
+.vb{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+.vb h3{font-size:19px}.vb p{font-size:14px;margin:0 0 12px;flex:1}
+.go{align-self:flex-start;background:var(--navy);color:#fff;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.gal figure{margin:0;border:1px solid #eee;border-radius:12px;overflow:hidden;background:var(--cream)}
+.gal img{width:100%;display:block;aspect-ratio:16/10;object-fit:cover}
+.gal figcaption{padding:8px 12px;font-size:13px}
+.docgrp{border:1px solid #e6ebef;border-radius:12px;margin:10px 0;background:#fff}
+.docgrp summary{cursor:pointer;padding:12px 16px;font-weight:700;color:var(--navy)}
+.docgrp .c{background:var(--leaf);color:#fff;border-radius:999px;padding:0 8px;font-size:12px;margin-left:6px}
+.docgrp ul{margin:0;padding:0 16px 14px 34px}.docgrp li{margin:.45em 0;font-size:14.5px}
+.d{color:#8a9096;font-size:12.5px;margin-left:6px}.n{display:block;color:#7a8086;font-size:12.5px}
+.note{background:var(--cream);border-left:4px solid var(--leaf);padding:10px 14px;border-radius:8px;font-size:14px}
+.btn{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;border-radius:999px;padding:9px 18px;font-weight:600;font-size:14px;margin:6px 8px 0 0}
+.btn.alt{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}
+footer{padding:30px 20px;text-align:center;font-size:13px;color:#8a9096;border-top:1px solid #eee}
+</style>
+</head>
+<body>
+<header class="top"><div class="nav"><b>Kaabin Hotel</b><a href="#overview">Overview</a><a href="#viewers">3D viewers</a><a href="#road">Access road</a><a href="#gallery">Renders &amp; plans</a><a href="#docs">Documents</a></div></header>
+<div class="hero"><div class="wrap">
+<span class="tag">Draft · preliminary design</span>
+<h1>Kaabin Hotel de Cabañas</h1>
+<p class="lead">A cabin hotel in the Mayan jungle on lots 006 and 007, Region 15, Tulum, Quintana Roo: 15 A-frame cabins around one pool, an entrance pavilion, and a geocell access road on Calle 25 Poniente.</p>
+<div class="stats">
+<div class="stat"><b>15</b><span>cabins: 6 × 2p · 5 × 4p · 4 × 6p</span></div>
+<div class="stat"><b>56</b><span>guests</span></div>
+<div class="stat"><b>3,526.97 m²</b><span>lots 006 + 007 combined</span></div>
+<div class="stat"><b>49.9 %</b><span>jungle / open ground (v6)</span></div>
+<div class="stat"><b>386.8 m²</b><span>entrance pavilion v2 roof</span></div>
+<div class="stat"><b>446 m</b><span>access road, about 5 m wide</span></div>
+</div>
+<p><a class="btn" href="viewers/masterplan-v6.html">Open master plan 3D</a><a class="btn alt" href="#docs">All documents</a></p>
+</div></div>
+<main class="wrap">
+<section id="overview">
+<h2>Overview &amp; master plan</h2>
+<div class="cols">
+<div>
+<h3>Site</h3>
+<ul class="facts">
+<li>Calle 23 Poniente between Calle 6 Sur and Calle 8 Sur, Tulum. Lots 006 and 007 sit in the central column of a 10,000 m² block of 12 lots.</li>
+<li>Lot 006: 1,763.47 m², 35.92 m front on Calle 23 Pte. Lot 007: 1,763.50 m², 35.92 m front on Calle 25 Pte.</li>
+<li>Together about 35.92 × 98.19 m, studied as one site for design; legally still two lots.</li>
+<li>Setbacks, COS/CUS and land use are still to be confirmed (land-use certificate / PDU Tulum).</li>
+</ul>
+<h3>Master plan v6 (Nov 24, 2026)</h3>
+<ul class="facts">
+<li>Only the pool by Calle 25 Pte remains (36.5 m²); the north pool from v5 is removed.</li>
+<li>All 15 cabins still fit inside the setbacks, with at least 2.00 m between cabins and 1.5 m to the pool.</li>
+<li>Small cabins rearranged around the pool: K01 (4p) and K02 (2p) to the west, K15 (2p) to the east, K12 (2p) to the south end.</li>
+<li>Privacy check with the central planting: 8 cabins pass, 1 passes with a screen, 6 do not (v5: 9 / 4 / 2).</li>
+</ul>
+</div>
+<div>
+<h3>Cabins</h3>
+<ul class="facts">
+<li>K01 Ba'ats' · K02 Ja'abin · K03 K'uuk · K04 Ya'axché · K05 Chakah · K06 Tsuts'uy · K07 Báalam · K08 Pich · K09 Kitam · K10 Kéej · K11 Ma'ax · K12 Ya'ax Nik · K13 Kuuts · K14 Chukum · K15 Kanisté.</li>
+<li>2p and 4p cabins: A-frame v6 body 6.15 × 9.54 m with a 2.0 m deck. The four 6p cabins (K03, K05, K10, K13) are shown as 7 × 11 m placeholders with a 2.4 m deck; their design is still to be defined.</li>
+</ul>
+<h3>Entrance pavilion v2 (Nov 24, 2026)</h3>
+<ul class="facts">
+<li>Curved front wall on Calle 23 Pte (33.05 m, 9 m gate); pavilion 33.2 × 16.0 m with a 386.8 m² roof (v1: 309.6 m²).</li>
+<li>Gym 95.0 m² (west), lounge 75.3 m² (east), bar / check-in 31.0 m², coworking for 8 (13.6 m²).</li>
+<li>Bathrooms 30.6 m² in chukum (3 WC + 1 accessible WC); gym changing rooms with 10 lockers each.</li>
+<li>Preliminary concrete structure: 43 posts, same system as cabin v6, pending structural engineer / DRO review and a soil study.</li>
+</ul>
+</div>
+</div>
+<p class="note">Everything here is a preliminary design draft. Structure, setbacks and land use still need review by a structural engineer, the DRO and the Tulum regulations.</p>
+</section>
+<section id="viewers">
+<h2>3D interactive viewers</h2>
+<p>7 interactive 3D models plus the access-road project page. Drag to orbit, scroll to zoom, right-click to pan. Each viewer has a “← Kaabin Hotel” button to come back here.</p>
+<div class="vgrid"><a class="vcard" href="viewers/masterplan-v6.html"><img src="img/thumbs/viewers_masterplan-v6.jpg" alt="Master plan v6 · 3D" loading="lazy" width="900" height="553"><div class="vb"><h3>Master plan v6 · 3D</h3><p>Lots 006 + 007, Calle 23 Pte, Tulum. 15 cabins on their dated sun azimuths, zapote boardwalk, jungle mass, sight-line cones. Aerial, oblique and terrace-level views.</p><span class="go">Open 3D &rarr;</span></div></a><a class="vcard" href="viewers/masterplan-v5.html"><img src="img/thumbs/viewers_masterplan-v5.jpg" alt="Master plan v5 · 3D" loading="lazy" width="900" height="553"><div class="vb"><h3>Master plan v5 · 3D</h3><p>Previous layout with two central pools, kept for comparison with v6.</p><span class="go">Open 3D &rarr;</span></div></a><a class="vcard" href="viewers/cabana-l7-v6-selva-luz.html"><img src="img/thumbs/viewers_cabana-l7-v6-selva-luz.jpg" alt="Cabin L7 v6 · Selva Maya light" loading="lazy" width="900" height="553"><div class="vb"><h3>Cabin L7 v6 · Selva Maya light</h3><p>A-frame cabin v6 with natural light through the Mayan jungle: sun, moon, seasons, illuminance meter and species.</p><span class="go">Open 3D &rarr;</span></div></a><a class="vcard" href="viewers/cabana-l7-v6-amueblada.html"><img src="img/thumbs/viewers_cabana-l7-v6-amueblada.jpg" alt="Cabin L7 v6 · furnished (Maison Bali)" loading="lazy" width="900" height="553"><div class="vb"><h3>Cabin L7 v6 · furnished (Maison Bali)</h3><p>Furnished A-frame cabin v6: description, views, measurements, layers, installations and quantities.</p><span class="go">Open 3D &rarr;</span></div></a><a class="vcard" href="viewers/cabana-6p.html"><img src="img/thumbs/viewers_cabana-6p.jpg" alt="Cabin for 6 people · 3D" loading="lazy" width="900" height="553"><div class="vb"><h3>Cabin for 6 people · 3D</h3><p>6-person cabin model (Maison Bali furnishing).</p><span class="go">Open 3D &rarr;</span></div></a><a class="vcard" href="viewers/entrada.html"><img src="img/thumbs/viewers_entrada.jpg" alt="Entrance pavilion · 3D (v1)" loading="lazy" width="900" height="553"><div class="vb"><h3>Entrance pavilion · 3D (v1)</h3><p>Lounge, bar / check-in and gym under one steel, wood and glass roof, exploded layers and day / night light. Pavilion v2 is shown in the plans below.</p><span class="go">Open 3D &rarr;</span></div></a><a class="vcard" href="roads/viewer.html"><img src="img/thumbs/roads_viewer.jpg" alt="Access road · 3D (Geocell option A)" loading="lazy" width="900" height="553"><div class="vb"><h3>Access road · 3D (Geocell option A)</h3><p>446 m access road, Calle 25 Pte from Av. Kukulkán to Calle 8 Sur: geocell + crushed limestone section, cut, size, views and drive mode.</p><span class="go">Open 3D &rarr;</span></div></a><a class="vcard" href="roads/"><img src="img/thumbs/roads_index.jpg" alt="Access road · project page" loading="lazy" width="900" height="553"><div class="vb"><h3>Access road · project page</h3><p>Trace, measured widths, build-up, quantities, costs, trees and downloads (KMZ, KML, GLB, infographic PDF).</p><span class="go">Open page &rarr;</span></div></a></div>
+</section>
+<section id="road">
+<h2>Access road · Geocell option A (SBQ-2026-010)</h2>
+<div class="cols"><div>
+<ul class="facts">
+<li>Calle 25 Poniente, from Av. Kukulkán (north edge of Adora Tulum) to Calle 8 Sur: 446 m long, about 5.0 m wide on average (4.0–6.5 m over 9 measured stations), 2,230 m².</li>
+<li>Build-up: 2.5 cm crushed limestone cover · 150 mm HDPE geocell filled with crushed limestone · nonwoven geotextile 200 g/m² · 15 cm local sascab base at 95% Proctor · compacted subgrade. Staked edges and 30 cm sascab shoulders, no concrete.</li>
+<li>Quantities at 5.0 m: 44 trucks of sascab and 37 trucks of crushed limestone (14 m³, with 5% contingency), 104 geocell panels, 9 geotextile rolls of 4 × 100 m, 1,452 stakes.</li>
+<li>Option A (geocell) is with Quote Boss as draft quote SBQ-2026-010.</li>
+</ul></div><div>
+<a class="vcard" href="roads/"><img src="img/road-render-v5.jpg" alt="Access road render with native jungle" loading="lazy"><div class="vb"><h3>Open the access road page</h3><p>Trace, widths, build-up, quantities, cost options, trees and downloads, plus the 3D road viewer.</p><span class="go">Open &rarr;</span></div></a>
+</div></div>
+</section>
+<section id="gallery">
+<h2>Renders &amp; plans</h2>
+<div class="gal"><figure><a href="img/masterplan-v6-planta.jpg" target="_blank"><img src="img/masterplan-v6-planta.jpg" alt="Master plan v6 · plan (lots 006–007)" loading="lazy"></a><figcaption>Master plan v6 · plan (lots 006–007)</figcaption></figure><figure><a href="img/masterplan-v5-v6.jpg" target="_blank"><img src="img/masterplan-v5-v6.jpg" alt="Master plan v5 → v6: one pool, small cabins rearranged" loading="lazy"></a><figcaption>Master plan v5 → v6: one pool, small cabins rearranged</figcaption></figure><figure><a href="img/pabellon-v2-planta.jpg" target="_blank"><img src="img/pabellon-v2-planta.jpg" alt="Entrance pavilion v2 · plan" loading="lazy"></a><figcaption>Entrance pavilion v2 · plan</figcaption></figure><figure><a href="img/pabellon-v1-v2.jpg" target="_blank"><img src="img/pabellon-v1-v2.jpg" alt="Entrance pavilion v1 → v2" loading="lazy"></a><figcaption>Entrance pavilion v1 → v2</figcaption></figure><figure><a href="img/cabana-6p-planta-3d.jpg" target="_blank"><img src="img/cabana-6p-planta-3d.jpg" alt="6-person cabin · 3D plan" loading="lazy"></a><figcaption>6-person cabin · 3D plan</figcaption></figure><figure><a href="img/terreno-lotes.jpg" target="_blank"><img src="img/terreno-lotes.jpg" alt="Lots 006 and 007 (redrawn, illustrative diagram)" loading="lazy"></a><figcaption>Lots 006 and 007 (redrawn, illustrative diagram)</figcaption></figure><figure><a href="img/road-render-v5.jpg" target="_blank"><img src="img/road-render-v5.jpg" alt="Access road render v5 · native jungle (AI-edited illustration)" loading="lazy"></a><figcaption>Access road render v5 · native jungle (AI-edited illustration)</figcaption></figure><figure><a href="img/road-geocell-v2.jpg" target="_blank"><img src="img/road-geocell-v2.jpg" alt="Geocell + local sascab render v2 (AI illustration)" loading="lazy"></a><figcaption>Geocell + local sascab render v2 (AI illustration)</figcaption></figure><figure><a href="img/road-3d-cutaway.jpg" target="_blank"><img src="img/road-3d-cutaway.jpg" alt="Access road 3D · cutaway" loading="lazy"></a><figcaption>Access road 3D · cutaway</figcaption></figure><figure><a href="img/road-3d-eyelevel.jpg" target="_blank"><img src="img/road-3d-eyelevel.jpg" alt="Access road 3D · eye level" loading="lazy"></a><figcaption>Access road 3D · eye level</figcaption></figure></div>
+</section>
+<section id="docs">
+<h2>Project documents</h2>
+<p>41 Kaabin Hotel files from the project index (Google Drive access required). <a href="https://docs.google.com/spreadsheets/d/1hyO8QKnduEkgE7pgH6Ml5xL0eL8v7OvTOF8GDUiPTkA/edit#gid=851142668" target="_blank" rel="noopener">Kaabin Hotel: all documents</a>.</p>
+<details class="docgrp" open><summary>PDFs (dossiers, plans, quotes) <span class="c">9</span></summary><ul><li><a href="https://drive.google.com/file/d/1XFaWh0_g4zmuXBhkcA9cHfNCpAJtT919/view?usp=drivesdk" target="_blank" rel="noopener">SBQ-2026-010_Kaabin_Camino_LE_BORRADOR_rev2.pdf</a> <span class="d">2026-12-06</span> <span class="n">Caminos: PDF rev. 2 de SBQ-2026-010.</span></li><li><a href="https://drive.google.com/file/d/1JZqjjgWM1efTQQ0uoJZWad2OVrZ2eOf0/view?usp=drivesdk" target="_blank" rel="noopener">SBQ-2026-010_Kaabin_Camino_LE_BORRADOR_anterior_20261206_1732.pdf</a> <span class="d">2026-12-06</span> <span class="n">Caminos: PDF anterior de SBQ-2026-010.</span></li><li><a href="https://drive.google.com/file/d/1JZCY-P5xwKfBA62_DtARxKIEpksw6rRS/view?usp=drivesdk" target="_blank" rel="noopener">Kaabin – Análisis Top 10% Airbnb Tulum – 2026-11-23.pdf</a> <span class="d">2026-11-29</span> <span class="n">Análisis en PDF.</span></li><li><a href="https://drive.google.com/file/d/1okXHigaATxKqrta1ySFF38nBI4eH608S/view?usp=drivesdk" target="_blank" rel="noopener">Kaabin_cabanas_dossier_completo_2026-11-24_v6_pabellon-v2_servicios.pdf</a> <span class="d">2026-11-26</span> <span class="n">Dossier completo v6.</span></li><li><a href="https://drive.google.com/file/d/1ZUFtqA1h6J-whCruoLVyPFVZ9XNOrB1-/view?usp=drivesdk" target="_blank" rel="noopener">Kaabin_cabanas_dossier_ligero_2026-11-24_v6_pabellon-v2_servicios.pdf</a> <span class="d">2026-11-26</span> <span class="n">Dossier ligero v6.</span></li><li><a href="https://drive.google.com/file/d/1xXb6crHw3HPcMb0-blFtOZT60RzS7zCl/view?usp=drivesdk" target="_blank" rel="noopener">Kaabin_masterplan_v6_lotes006-007.pdf</a> <span class="d">2026-11-24</span> <span class="n">Masterplan v6, lotes 006-007.</span></li><li><a href="https://drive.google.com/file/d/1-kclJSEj2IwNlujje5bbyAhl8Cd_H3_g/view?usp=drivesdk" target="_blank" rel="noopener">Kaabin_entrada_pabellon_dossier.pdf</a> <span class="d">2026-11-22</span> <span class="n">Dossier de la entrada/pabellón.</span></li><li><a href="https://drive.google.com/file/d/1ZueffVnC9TyBkMNgasc1h_bFNtTvEhgb/view?usp=drivesdk" target="_blank" rel="noopener">Kaabin_cabana_6p_hoja_acotada.pdf</a> <span class="d">2026-11-22</span> <span class="n">Hoja acotada de la cabaña de 6 personas.</span></li><li><a href="https://drive.google.com/file/d/1BD0Rfb4ee760_PwhxY_fZrQLfrdNk4jN/view?usp=drivesdk" target="_blank" rel="noopener">SBQ-2026-007_v2_Kaabin_Cabanas_v6_BORRADOR_rev-2026-11-21_15cab.pdf</a> <span class="d">2026-11-21</span> <span class="n">SBQ-2026-007 v2, PDF rev. 21-nov.</span></li></ul></details>
+<details class="docgrp"><summary>Spreadsheets <span class="c">13</span></summary><ul><li><a href="https://docs.google.com/spreadsheets/d/1lCZ4PaqWiuZyMC97zfuOilUzsMIM1irytD7uToinZXQ/edit?usp=drivesdk" target="_blank" rel="noopener">Kaabin access road – geocell + sascab takeoff (Calle 25 Poniente, Tulum)</a> <span class="d">2026-12-06</span> <span class="n">Caminos: cálculo de geocelda + sascab (Design Boss).</span></li><li><a href="https://docs.google.com/spreadsheets/d/13PtTWAyyK56ojB37thknDnPpsZvBsVBhm969mvD2Zk0/edit?usp=drivesdk" target="_blank" rel="noopener">SBQ-2026-010_Kaabin_Camino_LE_BORRADOR</a> <span class="d">2026-12-06</span> <span class="n">Caminos: cotización SBQ-2026-010 (Quote Boss), borrador.</span></li><li><a href="https://docs.google.com/spreadsheets/d/1IuJZ9GjnpnoihxJeq5uIS-hekMKj-hLHkhlF6HlRZcQ/edit?usp=drivesdk" target="_blank" rel="noopener">Geocell / ground grid suppliers – Tulum (Kaabin roads)</a> <span class="d">2026-12-06</span> <span class="n">Caminos: proveedores de geocelda en México (Research Boss).</span></li><li><a href="https://docs.google.com/spreadsheets/d/1PgNTUp964QlonVZendvRmWfjyJxLywIJQiA_EPKz-Yo/edit?usp=drivesdk" target="_blank" rel="noopener">Cotizacion_LE_Kaabin_Cabanas_v6_15mix_SBQ-2026-007_v2_BORRADOR</a> <span class="d">2026-11-25</span> <span class="n">Cotización SBQ-2026-007 v2 (borrador).</span></li><li><a href="https://docs.google.com/spreadsheets/d/1R5SnQYrV8wMaJNGVYU-FB6V0cHwNZ_hVL-2S-ngS6ZQ/edit?usp=drivesdk" target="_blank" rel="noopener">Kaabin – Top-10% Tulum Airbnb design changes (2026-11-23)</a> <span class="d">2026-11-24</span></li><li><a href="https://docs.google.com/spreadsheets/d/11nc4wt_9MmCas2NSzZ8kEQ3T0mm1lOBtm01pHXyGF9E/edit?usp=drivesdk" target="_blank" rel="noopener">Kaabin - Revenue by Occupancy 25-85% (A1 + Hotel de Cabañas) - 2026-11-23</a> <span class="d">2026-11-24</span></li><li><a href="https://docs.google.com/spreadsheets/d/1nbijULKVUo81JWdUyMTXMCZ_o0X-xFCozKN0GelpMDo/edit?usp=drivesdk" target="_blank" rel="noopener">Kaabin cabañas v6 · lista para cotizar (12 cabañas) · PRELIMINAR</a> <span class="d">2026-11-20</span> <span class="n">Preliminar.</span></li><li><a href="https://docs.google.com/spreadsheets/d/1vQLXfE5pEDiWOI5wvYP8_BH0dj4RA5_CODDRx39LG6Y/edit?usp=drivesdk" target="_blank" rel="noopener">Kaabin cabañas · Respaldo de energía (inversor Growatt + baterías Deye) · preliminar</a> <span class="d">2026-11-20</span> <span class="n">Preliminar.</span></li><li><a href="https://docs.google.com/spreadsheets/d/19fJs5GI61ihIfgVKyYLSRPv1TJlNc7-GTN2tXEN2WHI/edit?usp=drivesdk" target="_blank" rel="noopener">Kaabin – Piedra para pisos (comparativa) 2026-11-18</a> <span class="d">2026-11-19</span> <span class="n">Comparativa.</span></li><li><a href="https://docs.google.com/spreadsheets/d/17ZVuedRllAGZLOndpYqHbaBlAD12QxY9IotJ8yfvDiI/edit?usp=drivesdk" target="_blank" rel="noopener">Kaabin – Ingenieros estructurales y habilitado de acero (Tulum) 2026-11-19</a> <span class="d">2026-11-19</span></li><li><a href="https://docs.google.com/spreadsheets/d/1D9hZFNp6U_HaKdc1yPiBPWfdPsC1GkfyfrsYB8VKZ3I/edit?usp=drivesdk" target="_blank" rel="noopener">Kaabin Cabaña L7 - Cantidades y Costos</a> <span class="d">2026-11-18</span></li><li><a href="https://docs.google.com/spreadsheets/d/1lKEI_keVs5HjT5g_AyUkonbFp0g5hqkp5Hkxw8RYV0w/edit?usp=drivesdk" target="_blank" rel="noopener">Kaabin Terminacion de Obra Fase 1</a> <span class="d">2026-10-29</span> <span class="n">Terminación de obra fase 1 (piscina, bomba, cabañas).</span></li><li><a href="https://docs.google.com/spreadsheets/d/1yChuyJHlpOM8W9Nxf2o5DRUXH-FaxNHFU9dbFiWlYyM/edit?usp=drivesdk" target="_blank" rel="noopener">Cabañas KAABIN Fase 1 (12)</a> <span class="d">2026-03-22</span></li></ul></details>
+<details class="docgrp"><summary>Research briefs & docs <span class="c">8</span></summary><ul><li><a href="https://docs.google.com/document/d/16wHa9XWk6iGCz4wSnbMTM600ztkuwY21HPUwQG8UtE4/edit?usp=drivesdk" target="_blank" rel="noopener">LEEME – Índice</a> <span class="d">2026-11-29</span> <span class="n">Índice de la carpeta.</span></li><li><a href="https://docs.google.com/document/d/1YA1yiv_T5O-7WgdDREaWvxkvUV4c9UkJSMph_aLsQmc/edit?usp=drivesdk" target="_blank" rel="noopener">Kaabin – Sistema constructivo cabañas – brief 2026-11-10.md</a> <span class="d">2026-11-29</span> <span class="n">Brief de investigación.</span></li><li><a href="https://docs.google.com/document/d/1YUrQDQ8xMgIMTy1xdMAmAd_6ecsHeHWfCVWWoykJGv4/edit?usp=drivesdk" target="_blank" rel="noopener">Kaabin – Aislamiento (insulation) – brief 2026-11-19.md</a> <span class="d">2026-11-29</span> <span class="n">Brief de investigación.</span></li><li><a href="https://docs.google.com/document/d/1hAigZRMr6Qk9Eznzh9tr7nEJJYUVlgphVpmGrpnWAts/edit?usp=drivesdk" target="_blank" rel="noopener">Kaabin – Piedra para pisos – brief 2026-11-18.md</a> <span class="d">2026-11-29</span> <span class="n">Brief de investigación.</span></li><li><a href="https://docs.google.com/document/d/1Tlbtm0VMB3GY4XDcyejN1wEGhDJPPUei-4f6ntsfT3I/edit?usp=drivesdk" target="_blank" rel="noopener">Kaabin – A-frame pino: BOM y costo – resumen 2026-11-10.md</a> <span class="d">2026-11-29</span> <span class="n">Resumen de investigación.</span></li><li><a href="https://docs.google.com/document/d/1tRRpWlH3PidVEd4deqZ3BYHL8LyZab-PV4JuVF46Oyo/edit?usp=drivesdk" target="_blank" rel="noopener">Kaabin – Iluminación selva (selva lighting) – brief 2026-11-19.md</a> <span class="d">2026-11-29</span> <span class="n">Brief de investigación.</span></li><li><a href="https://docs.google.com/document/d/1aKYvvVM3sGDKYZr8ZWWPdP3D8yLvJYYYSRWVfS6dQYQ/edit?usp=drivesdk" target="_blank" rel="noopener">Kaabin – Análisis Top 10% Airbnb Tulum – 2026-11-23 – brief.md</a> <span class="d">2026-11-29</span> <span class="n">Brief de investigación.</span></li><li><a href="https://docs.google.com/document/d/12dOWBVfUUPlCvxZWufOR9unMobcimZHOzOrhfFOlXMU/edit?usp=drivesdk" target="_blank" rel="noopener">Kaabin – Modelo financiero (rerun) – brief 2026-11-10.md</a> <span class="d">2026-11-29</span> <span class="n">Brief de investigación.</span></li></ul></details>
+<details class="docgrp"><summary>Drive folders <span class="c">8</span></summary><ul><li><a href="https://drive.google.com/drive/folders/1CJ5ZXNc8gZL39zftGcISZ91UcI_2o5ZT" target="_blank" rel="noopener">Kaabin Camino Calle 25 Poniente (SBQ-2026-010)</a> <span class="d">2026-12-06</span> <span class="n">Caminos: carpeta de SBQ-2026-010.</span></li><li><a href="https://drive.google.com/drive/folders/19eNzXBCcR4MTHDeUG8oN5G1YtrnFFu38" target="_blank" rel="noopener">01 Dossier y planos</a> <span class="d">2026-11-24</span> <span class="n">Subcarpeta.</span></li><li><a href="https://drive.google.com/drive/folders/1yUqplNH8hjrkBz6gbTFucrdXsygE-jnD" target="_blank" rel="noopener">02 Cotizaciones</a> <span class="d">2026-11-24</span> <span class="n">Subcarpeta.</span></li><li><a href="https://drive.google.com/drive/folders/1keNq5yI2cdA0nKBeyJdli4prJPn78nK6" target="_blank" rel="noopener">03 Investigación</a> <span class="d">2026-11-24</span> <span class="n">Subcarpeta.</span></li><li><a href="https://drive.google.com/drive/folders/1os4Id2YqbM0dUAysLU48KG2YzikArw6i" target="_blank" rel="noopener">04 Finanzas</a> <span class="d">2026-11-24</span> <span class="n">Subcarpeta.</span></li><li><a href="https://drive.google.com/drive/folders/1BJ2pn2FYlNYhiaeZmmhLtc-DVTx0fqOu" target="_blank" rel="noopener">05 Terreno</a> <span class="d">2026-11-24</span> <span class="n">Subcarpeta.</span></li><li><a href="https://drive.google.com/drive/folders/1d6sr3OcrNSrMQx6PcfQWVV-6RFhknPV1" target="_blank" rel="noopener">Cotizaciones Carpintería Rene</a> <span class="d">2026-11-05</span> <span class="n">Cotizaciones de carpintería.</span></li><li><a href="https://drive.google.com/drive/folders/1DlCieRl7iba_X0Y0BVCqFWIECmypAXf6" target="_blank" rel="noopener">Kaabin Hotel – carpeta raíz de Drive</a> <span class="n">Carpeta e índice del proyecto.</span></li></ul></details>
+<details class="docgrp"><summary>Other <span class="c">3</span></summary><ul><li><a href="https://drive.google.com/file/d/1zJeGc0hovUDpTKuszMMhd93bhzSZgDrB/view?usp=drivesdk" target="_blank" rel="noopener">Kaabin Access Road – Tulum (Google Earth)</a> <span class="d">2026-12-06</span> <span class="n">Caminos: traza en imagen satelital (archivo de Google Earth).</span></li><li><a href="https://drive.google.com/file/d/1hmhROXuIKH1helrpUX_woMTutGIscv1_/view?usp=drivesdk" target="_blank" rel="noopener">Kaabin_Hotel_Cabanas_infographic_1080x1350.png</a> <span class="d">2026-11-24</span> <span class="n">Infografía (imagen PNG).</span></li><li><a href="https://www.singhalglobal.com/blog/gravel-driveway-geocell-ground-grid" target="_blank" rel="noopener">Artículo de referencia: geocelda para caminos de grava</a> <span class="n">Caminos: referencia técnica (Singhal). Página verificada con lectura web 2026-12-08.</span></li></ul></details>
+
+</section>
+</main>
+<footer>Kaabin Hotel de Cabañas · LongevityExplorer · Tulum, Quintana Roo · preliminary design draft</footer>
+</body>
+</html>
