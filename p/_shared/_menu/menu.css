@@ -1,0 +1,66 @@
+/* LongevityExplorer site menu - all selectors are under #lxm-root (prefix lxm-). */
+#lxm-root,#lxm-root :not(path){all:unset;box-sizing:border-box}
+#lxm-root{--lxm-navy:#163A5F;--lxm-sky:#6EC1E4;--lxm-green:#61CE70;--lxm-cream:#FDF9F4;--lxm-h:48px;--lxm-gap:12px;--lxm-x:0px;--lxm-y:0px;
+ font:400 16px/1.3 "Roboto Flex",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--lxm-navy);-webkit-text-size-adjust:100%}
+#lxm-root.lxm-lg{--lxm-h:56px;font-size:18px}
+#lxm-root svg{display:block;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+/* button */
+#lxm-root .lxm-btn{position:fixed;z-index:4000;display:flex;align-items:center;gap:8px;min-height:var(--lxm-h);min-width:var(--lxm-h);padding:0 16px 0 12px;
+ background:var(--lxm-navy);color:var(--lxm-cream);border:2px solid var(--lxm-sky);border-radius:999px;box-shadow:0 4px 14px rgba(22,58,95,.35);cursor:pointer;
+ font-weight:600;letter-spacing:.01em;-webkit-tap-highlight-color:transparent;touch-action:manipulation;user-select:none}
+#lxm-root .lxm-btn:active{background:#0f2a46}
+#lxm-root .lxm-lbl{display:block}
+#lxm-root[data-pos^="t"] .lxm-btn{top:calc(var(--lxm-gap) + env(safe-area-inset-top,0px) + var(--lxm-y))}
+#lxm-root[data-pos^="b"] .lxm-btn{bottom:calc(var(--lxm-gap) + env(safe-area-inset-bottom,0px) + var(--lxm-y))}
+#lxm-root[data-pos^="m"] .lxm-btn{top:50%;margin-top:calc(var(--lxm-h) / -2 + var(--lxm-y))}
+#lxm-root[data-pos$="l"] .lxm-btn{left:calc(var(--lxm-gap) + env(safe-area-inset-left,0px) + var(--lxm-x))}
+#lxm-root[data-pos$="r"] .lxm-btn{right:calc(var(--lxm-gap) + env(safe-area-inset-right,0px) + var(--lxm-x))}
+/* scrim */
+#lxm-root .lxm-scrim{position:fixed;z-index:2147483000;inset:0;background:rgba(22,58,95,.45);opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s;touch-action:none}
+#lxm-root.lxm-open .lxm-scrim{opacity:1;visibility:visible;transition:opacity .2s}
+/* drawer */
+#lxm-root .lxm-panel{position:fixed;z-index:2147483001;top:0;bottom:0;display:flex;flex-direction:column;width:min(340px,88vw);max-width:100%;
+ background:var(--lxm-cream);color:var(--lxm-navy);box-shadow:0 0 28px rgba(22,58,95,.35);visibility:hidden;transition:transform .22s ease,visibility 0s .22s;
+ padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);overscroll-behavior:contain}
+#lxm-root.lxm-lg .lxm-panel{width:min(400px,88vw)}
+#lxm-root[data-side="l"] .lxm-panel{left:0;transform:translateX(-102%);border-radius:0 18px 18px 0;border-right:4px solid var(--lxm-sky)}
+#lxm-root[data-side="r"] .lxm-panel{right:0;transform:translateX(102%);border-radius:18px 0 0 18px;border-left:4px solid var(--lxm-sky)}
+#lxm-root.lxm-open .lxm-panel{transform:none;visibility:visible;transition:transform .22s ease}
+#lxm-root .lxm-head{display:flex;align-items:center;justify-content:space-between;padding:10px 10px 6px 20px}
+#lxm-root .lxm-title{display:block;font:700 24px/1.2 "Inria Serif",Georgia,serif;color:var(--lxm-navy)}
+#lxm-root .lxm-x{display:flex;align-items:center;justify-content:center;min-width:var(--lxm-h);min-height:var(--lxm-h);border-radius:50%;cursor:pointer;color:var(--lxm-navy);touch-action:manipulation}
+#lxm-root .lxm-x:active{background:rgba(110,193,228,.3)}
+#lxm-root nav{display:block;flex:1 1 auto;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:4px 10px 10px}
+#lxm-root .lxm-list{display:block}
+#lxm-root .lxm-list li{display:block;margin:0 0 4px}
+#lxm-root .lxm-a{display:flex;align-items:center;gap:12px;min-height:var(--lxm-h);padding:8px 12px;border-radius:12px;cursor:pointer;color:var(--lxm-navy);text-decoration:none;font-weight:500;border-left:5px solid transparent;touch-action:manipulation}
+#lxm-root .lxm-a:active{background:rgba(110,193,228,.3)}
+#lxm-root .lxm-a[aria-current="page"]{background:rgba(110,193,228,.28);border-left-color:var(--lxm-green);font-weight:700}
+#lxm-root .lxm-n{display:flex;align-items:center;justify-content:center;flex:0 0 28px;height:28px;border-radius:50%;background:var(--lxm-navy);color:var(--lxm-cream);font:600 14px/1 "Roboto Flex",system-ui,sans-serif}
+#lxm-root .lxm-a[aria-current="page"] .lxm-n{background:var(--lxm-green);color:var(--lxm-navy)}
+#lxm-root .lxm-t{display:block;flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
+#lxm-root .lxm-tag{display:block;flex:0 0 auto;font-size:12px;font-weight:600;padding:3px 8px;border-radius:999px;border:1px solid var(--lxm-sky);color:#16275F;background:#fff}
+#lxm-root .lxm-foot{display:block;padding:8px 20px 14px;font-size:12px;opacity:.7}
+/* keyboard focus: visible on light and dark backgrounds */
+#lxm-root .lxm-btn:focus-visible,#lxm-root .lxm-x:focus-visible,#lxm-root .lxm-a:focus-visible{outline:3px solid var(--lxm-sky);outline-offset:2px;box-shadow:0 0 0 6px #fff}
+@media (prefers-reduced-motion:reduce){#lxm-root .lxm-panel,#lxm-root .lxm-scrim{transition:none}}
+@media print{#lxm-root{display:none!important}}
+/* slot mode (data-slot): only the button lives inside the host header (#lxm-btnhost); drawer and scrim stay in #lxm-root on <body> so no host stacking context can cover them. Same rules as the button block above. */
+#lxm-btnhost,#lxm-btnhost :not(path){all:unset;box-sizing:border-box}
+#lxm-btnhost{--lxm-navy:#163A5F;--lxm-sky:#6EC1E4;--lxm-green:#61CE70;--lxm-cream:#FDF9F4;--lxm-h:48px;--lxm-gap:12px;--lxm-x:0px;--lxm-y:0px;
+ font:400 16px/1.3 "Roboto Flex",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--lxm-navy);-webkit-text-size-adjust:100%}
+#lxm-btnhost.lxm-lg{--lxm-h:56px;font-size:18px}
+#lxm-btnhost svg{display:block;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+/* button */
+#lxm-btnhost .lxm-btn{position:fixed;z-index:4000;display:flex;align-items:center;gap:8px;min-height:var(--lxm-h);min-width:var(--lxm-h);padding:0 16px 0 12px;
+ background:var(--lxm-navy);color:var(--lxm-cream);border:2px solid var(--lxm-sky);border-radius:999px;box-shadow:0 4px 14px rgba(22,58,95,.35);cursor:pointer;
+ font-weight:600;letter-spacing:.01em;-webkit-tap-highlight-color:transparent;touch-action:manipulation;user-select:none}
+#lxm-btnhost .lxm-btn:active{background:#0f2a46}
+#lxm-btnhost .lxm-lbl{display:block}
+#lxm-btnhost .lxm-btn:focus-visible{outline:3px solid var(--lxm-sky);outline-offset:2px;box-shadow:0 0 0 6px #fff}
+#lxm-btnhost{display:block}
+#lxm-btnhost .lxm-btn{position:static;margin:0;box-shadow:none;z-index:auto}
+@media (max-width:420px){#lxm-btnhost .lxm-btn{padding:0;justify-content:center}#lxm-btnhost .lxm-lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+
+#lxm-root .lxm-a[data-lxm-ext] .lxm-t::after{content:" \2197";font-weight:700;color:var(--lxm-navy)}
+#lxm-root .lxm-a[data-lxm-ext]{margin-top:6px;border-top:1px solid rgba(22,58,95,.15);border-radius:0 0 12px 12px}
